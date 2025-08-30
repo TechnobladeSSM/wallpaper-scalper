@@ -2,11 +2,11 @@ import os
 import random
 import requests
 
-API_KEY     = "5hyhzjXmMA5XXfhCuj4XhpSuarHYo2JM"
+API_KEY     = "INSERT API KEY HERE"
 API_URL     = "https://wallhaven.cc/api/v1/search"
 HEADERS     = {"User-Agent": "wallhaven-batch-downloader/1.0"}
 
-# Tag groups
+# Tag Groups.... Feel free to choose your own this is just what I was interested in. also change your group order further down if you change the groups here
 TAG_GROUPS = {
     "nature": [
         "nature","landscape","forest","mountains","lake","trees",
@@ -27,7 +27,7 @@ TAG_GROUPS = {
     ]
 }
 
-DOWNLOAD_DIR         = r"C:\Users\kiran\Downloads\test folder\pictures"
+DOWNLOAD_DIR         = r"Location that you want the pictures to download to"
 IMAGES_PER_GROUP     = 100
 GROUP_ORDER          = ["nature","space","computers","formula1"]
 MAX_QUERIES_PER_GROUP= 20
